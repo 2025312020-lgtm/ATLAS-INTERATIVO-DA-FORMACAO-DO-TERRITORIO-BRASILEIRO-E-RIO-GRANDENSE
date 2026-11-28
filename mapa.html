@@ -2330,113 +2330,8 @@
         atualizarLinhaDoTempo();
         atualizarNotaLinhaDoTempo();
 
-        // ===== Texto explicativo de cada camada (edite aqui para ajustar os textos) =====
-        var TEXTOS_CAMADAS = {
-            "FUMO_2": [
-                        "Cultivado no Brasil desde o período colonial, o fumo teve na Bahia, em especial no Recôncavo, um dos seus principais centros. Boa parte da produção era trocada por africanos escravizados no tráfico atlântico.",
-                        "No Rio Grande do Sul, a cultura se firmou nas colônias de imigrantes alemães a partir do século XIX, com destaque para a região de Santa Cruz do Sul, e segue como atividade da agricultura familiar."
-            ],
-            "PAUBRASIL_3": [
-                        "O pau-brasil foi a primeira riqueza explorada pelos portugueses, no século XVI. Da madeira se extraía um corante vermelho muito procurado pela indústria têxtil europeia, e foi dele que o território acabou herdando o nome.",
-                        "A extração ocorria na mata atlântica do litoral e se apoiava no escambo com os povos indígenas, que cortavam e carregavam as toras em troca de objetos como machados, facas e tecidos. A exploração intensa reduziu muito as florestas dessa espécie."
-            ],
-            "CANADEAUCAR_4": [
-                        "O açúcar organizou a economia colonial a partir de meados do século XVI. Os engenhos combinavam grandes propriedades, monocultura voltada à exportação e trabalho de africanos escravizados.",
-                        "A produção se concentrou no litoral do Nordeste, sobretudo em Pernambuco e na Bahia, e fez do açúcar o principal produto da colônia até a ascensão da mineração, no século XVIII."
-            ],
-            "CAF_5": [
-                        "No século XIX, o café tornou-se o principal produto de exportação do Brasil. A lavoura se expandiu pelo Vale do Paraíba, no Rio de Janeiro e em São Paulo, e depois avançou pelo oeste paulista.",
-                        "No início dependeu do trabalho de pessoas escravizadas e, com o fim da escravidão, passou a contar com imigrantes europeus. A riqueza do café financiou ferrovias, cidades e a industrialização do Sudeste."
-            ],
-            "DROGASDOSERTOEBORRACHA_6": [
-                        "As chamadas drogas do sertão eram produtos extraídos da floresta amazônica, como cacau, cravo, canela, salsaparrilha e castanhas, coletados com conhecimento e trabalho indígena e levados à Europa a partir do século XVII.",
-                        "A borracha, tirada do látex da seringueira, ganhou importância mundial entre o fim do século XIX e as primeiras décadas do XX, atraindo migrantes, sobretudo nordestinos, para os seringais da Amazônia."
-            ],
-            "MATE_7": [
-                        "A erva-mate era consumida pelos povos indígenas guaranis antes da chegada dos europeus e foi difundida entre os colonizadores, em parte pelo trabalho dos jesuítas nas reduções.",
-                        "Entre os séculos XIX e XX, a extração e o beneficiamento da erva-mate tornaram-se atividades econômicas importantes no sul do Brasil, no Paraná, em Santa Catarina e no Rio Grande do Sul."
-            ],
-            "PECUARIA_8": [
-                        "No Rio Grande do Sul, a criação de gado começou com os rebanhos trazidos pelos jesuítas, que se multiplicaram soltos nos campos do sul e se tornaram a base da ocupação do território. Daí surgiram as grandes estâncias.",
-                        "O couro e, depois, o charque, produzido sobretudo em Pelotas a partir do fim do século XVIII, ligaram a economia gaúcha ao restante do país. A criação também sustentou o tropeirismo, que levava animais do Sul para as regiões de mineração."
-            ],
-            "ALGODO_9": [
-                        "O algodão era cultivado e usado pelos povos indígenas antes da colonização e passou a ter valor comercial no século XVIII, sobretudo no Maranhão, de onde era exportado para a indústria têxtil inglesa.",
-                        "A produção cresceu de novo na década de 1860, quando a Guerra de Secessão dos Estados Unidos reduziu a oferta mundial, e se expandiu depois por outras áreas do Nordeste e do Sudeste."
-            ],
-            "OURO_27": [
-                        "A descoberta de ouro no fim do século XVII, na região das Minas Gerais, atraiu milhares de pessoas de Portugal e de outras partes da colônia. Em seguida, novas jazidas foram encontradas em Mato Grosso, Goiás e na Bahia, e as áreas de mineração se espalharam pelo interior.",
-                        "A mineração deslocou o eixo econômico do Nordeste açucareiro para o Centro-Sul e fez a capital da colônia passar de Salvador para o Rio de Janeiro, em 1763. A Coroa cobrava o quinto sobre o ouro e criou casas de fundição para controlar a produção, e o abastecimento das minas estimulou o tropeirismo e a abertura de novos caminhos."
-            ],
-            "CAMINHODASMISSOES_10": [
-                        "Rota que ligava a região das missões jesuítico-guaranis, no noroeste do atual Rio Grande do Sul, às demais áreas do território.",
-                        "Por ela circulavam pessoas, rebanhos e mercadorias entre as missões e o restante da região."
-            ],
-            "CAMINHOSALTERNATIVOS_11": [
-                        "Rotas secundárias, abertas ao lado dos caminhos principais, que encurtavam distâncias ou permitiam desviar de pontos de cobrança de impostos e de vigilância.",
-                        "Mostram que a circulação de tropas e de mercadorias não seguia um único traçado, mas uma rede de trilhas que mudava conforme o terreno, o clima e a fiscalização."
-            ],
-            "CAMINHODAVACARIADOSPINHAIS_12": [
-                        "Rota usada por tropeiros a partir da década de 1730 para levar gado e mulas do sul até a feira de Sorocaba, em São Paulo, subindo o planalto e passando pelos campos de Vacaria e pelos pinhais.",
-                        "Ao longo do trajeto surgiram pousos e povoados que deram origem a várias cidades da serra e do planalto."
-            ],
-            "CAMINHODAPRAIA_13": [
-                        "Rota que seguia a faixa litorânea, ligando o extremo sul ao norte pela beira-mar. Foi um dos primeiros caminhos usados pelos portugueses para chegar ao sul.",
-                        "Era usada para o transporte de tropas, gado e mercadorias entre o litoral sul e a região de Laguna."
-            ],
-            "CAMINHOSDASTROPAS_14": [
-                        "O tropeirismo foi o transporte de gado, mulas e cavalos do Sul para São Paulo e Minas Gerais, a partir do século XVIII, para abastecer as regiões de mineração e de grande população.",
-                        "Os caminhos das tropas ligaram economias distantes, e os pousos usados pelos tropeiros deram origem a muitas vilas e cidades."
-            ],
-            "ALEMES_15": [
-                        "A imigração alemã para o Rio Grande do Sul começou em 1824, com a fundação da colônia de São Leopoldo, no vale do rio dos Sinos. As famílias recebiam lotes de terra e se dedicavam à agricultura familiar e ao artesanato.",
-                        "A partir dali, novas colônias foram abertas em outros vales, como o do Caí e o do Taquari, e depois em direção ao norte e ao noroeste do estado."
-            ],
-            "ITALIANOS_16": [
-                        "A imigração italiana organizada para o Rio Grande do Sul começou em 1875, na Serra Gaúcha, com famílias vindas sobretudo do norte da Itália. Elas receberam lotes em colônias como Conde d'Eu, Dona Isabel e Caxias.",
-                        "Dedicaram-se ao cultivo da uva e de outros produtos, ao comércio e à pequena indústria, o que marcou a economia e a cultura da serra."
-            ],
-            "AORIANOS_17": [
-                        "A partir de 1752, casais vindos dos Açores foram trazidos pela Coroa portuguesa para povoar e defender o sul, numa época de disputa com a Espanha pelas terras da região.",
-                        "Fundaram povoados no litoral e no entorno do Guaíba, entre eles o Porto dos Casais, origem de Porto Alegre."
-            ],
-            "OUTRASETNIAS_18": [
-                        "Além de alemães, italianos e açorianos, outros grupos chegaram ao Rio Grande do Sul e ajudaram a formar a população do estado, como poloneses, russos, judeus e sírio-libaneses.",
-                        "Esses grupos fundaram colônias e comunidades em diversas regiões e se somaram à presença anterior de povos indígenas e de africanos escravizados e seus descendentes."
-            ],
-            "REDUES_19": [
-                        "As reduções eram aldeamentos em que os jesuítas reuniam povos indígenas guaranis, organizando a vida religiosa, o trabalho e a produção. Na primeira metade do século XVII, as que existiam na região foram atacadas pelos bandeirantes, e seus habitantes recuaram para o oeste do rio Uruguai.",
-                        "A partir de 1682 voltaram ao território gaúcho, formando os Sete Povos das Missões. O Tratado de Madri (1750) e a Guerra Guaranítica (1753–1756) levaram à destruição desse sistema."
-            ],
-            "ZONASDEMATA_20": [
-                        "Áreas de floresta, sobretudo no norte e nas encostas do estado, que foram pouco ocupadas pela pecuária, pois a criação de gado dependia dos campos.",
-                        "Foram elas que o governo destinou às colônias de imigrantes, que derrubaram a mata para abrir lavouras e povoados."
-            ],
-            "ZONASDECOLONIZAOMISTA_21": [
-                        "Regiões onde conviveram, no mesmo território, colonos de diferentes origens, como alemães, italianos, poloneses e outros, e onde nenhum grupo ocupou sozinho a área.",
-                        "Nelas, a mistura de culturas, línguas e costumes marcou a formação das comunidades."
-            ],
-            "ZONASCOLONIZADASPORITALIANOS_22": [
-                        "Áreas de predominância da colonização italiana, concentradas na Serra Gaúcha e nas regiões vizinhas, para onde as famílias avançaram a partir das primeiras colônias, de 1875 em diante.",
-                        "A pequena propriedade familiar e a produção de uva e vinho estão entre as marcas dessas áreas."
-            ],
-            "ZONASCOLONIZADASPORAORIANOS_23": [
-                        "Áreas ocupadas pelos casais açorianos desde meados do século XVIII, no litoral e no entorno do Guaíba.",
-                        "Ali se desenvolveram a agricultura em pequena escala, como o cultivo de trigo, e a pesca, e se mantiveram costumes e festas de origem açoriana."
-            ],
-            "ZONASCOLONIZADASPORALEMES_24": [
-                        "Áreas de predominância da colonização alemã, que se estenderam a partir do vale do rio dos Sinos pelos vales do Caí, do Taquari e do Jacuí, e depois pelo norte e noroeste do estado.",
-                        "A agricultura familiar em pequenas propriedades, o artesanato e o comércio deram origem a muitas cidades da região."
-            ],
-            "PRINCIPAISRUMOSDEPENETRAODOSBANDEIRANTES_25": [
-                        "As bandeiras eram expedições partidas sobretudo de São Paulo, nos séculos XVII e XVIII, que percorreram o interior em busca de indígenas para escravizar e, depois, de ouro e pedras preciosas.",
-                        "Ao avançar para o oeste e para o sul, ultrapassaram o limite do Tratado de Tordesilhas. No sul, atacaram as reduções jesuíticas no século XVII."
-            ],
-            "TORDESILHAS_26": [
-                        "O Tratado de Tordesilhas foi assinado em 1494 entre Portugal e Espanha. Dividiu as terras descobertas e por descobrir por uma linha imaginária a 370 léguas a oeste das ilhas de Cabo Verde.",
-                        "Com o tempo, a expansão de bandeirantes, pecuaristas e missionários ultrapassou essa linha, e tratados posteriores, como o de Madri (1750), redefiniram as fronteiras do sul."
-            ]
-        };
+        // ===== Texto explicativo de cada camada: em desenvolvimento (adicione "ID_DA_CAMADA": ["parágrafo", ...] aqui) =====
+        var TEXTOS_CAMADAS = {};
 
         function escaparHtml(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
         function periodoHtml(c) {
@@ -2485,7 +2380,7 @@
             infoAtual = { c: c, grupo: grupoNome, gatilho: gatilho };
             document.getElementById('ic-grupo').innerHTML = amostra(c) + '<span>' + grupoNome + '</span>';
             document.getElementById('ic-titulo').textContent = c.nome;
-            var paragrafos = TEXTOS_CAMADAS[c.k] || ['O texto explicativo desta camada ainda não foi cadastrado.'];
+            var paragrafos = TEXTOS_CAMADAS[c.k] || ['Em desenvolvimento'];
             document.getElementById('ic-corpo').innerHTML = paragrafos.map(function(t) { return '<p>' + t + '</p>'; }).join('') + periodoHtml(c) + fontesHtml(c);
             if (gatilho) { gatilho.classList.add('ativo'); gatilho.setAttribute('aria-expanded', 'true'); }
             infoEl.hidden = false;
