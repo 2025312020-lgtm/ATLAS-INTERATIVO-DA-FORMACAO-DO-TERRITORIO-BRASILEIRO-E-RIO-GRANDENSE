@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Guia do professor | Atlas interativo da formação do território brasileiro</title>
     <meta name="description" content="Sete atividades para usar o atlas interativo em sala de aula, com roteiros, adaptações de acessibilidade, critérios de avaliação e solução de problemas.">
+    <link rel="icon" type="image/svg+xml" href="logo-atlas-icone.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -33,6 +34,10 @@
         .topo { background: var(--card); border-bottom: 1px solid var(--hair); }
         .topo-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; max-width: 1180px; margin: 0 auto; padding: 14px clamp(20px, 5vw, 48px); }
         .topo img { display: block; height: 64px; width: auto; }
+        .marcas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
+        .marca-topo { display: inline-flex; align-items: center; gap: 12px; padding-left: 22px; border-left: 1px solid var(--hair); color: var(--ink); text-decoration: none; font: 700 17px/1.15 var(--titulo); }
+        .marca-topo img { height: 48px; }
+        .marca-topo small { display: block; font: 600 12px/1.2 var(--sans); color: var(--verde); }
         .topo nav { display: flex; flex-wrap: wrap; gap: 8px 22px; font: 600 15px/1 var(--sans); }
         .topo nav a { text-decoration: none; padding: 8px 0; }
         .topo nav a:hover { text-decoration: underline; }
@@ -99,6 +104,7 @@
             .sumario { position: static; margin-bottom: 24px; padding: 16px 18px; background: var(--card); border: 1px solid var(--hair); border-radius: 12px; }
             .sumario .sub { display: none; }
             .topo img { height: 52px; }
+            .marca-topo { padding-left: 0; border-left: 0; }
         }
         @media (max-width: 560px) {
             body { font-size: 16.5px; }
@@ -138,7 +144,10 @@
 
     <header class="topo">
         <div class="topo-in">
-            <a href="index.html" aria-label="Página inicial do atlas"><img src="logo-ifrs-rio-grande.png" width="499" height="778" alt="Instituto Federal Rio Grande do Sul, Campus Rio Grande"></a>
+            <div class="marcas">
+                <a href="index.html" aria-label="Página inicial do atlas"><img src="logo-ifrs-rio-grande.png" width="499" height="778" alt="Instituto Federal Rio Grande do Sul, Campus Rio Grande"></a>
+                <a class="marca-topo" href="index.html"><img src="logo-atlas-icone.svg" width="414" height="466" alt=""><span><small>Atlas interativo</small>Formação do território brasileiro</span></a>
+            </div>
             <nav aria-label="Navegação do site">
                 <a href="index.html">Página inicial</a>
                 <a href="mapa.html">Abrir o atlas</a>
@@ -182,7 +191,7 @@
                 <h2>Conhecendo o atlas</h2>
                 <p>O atlas é uma plataforma WebSIG que reúne mapas históricos georreferenciados sobre mapas base reais. Os estudantes ligam camadas, consultam informações e comparam períodos, em vez de apenas observar uma imagem fixa.</p>
                 <ul>
-                    <li><strong>Painel de camadas:</strong> as camadas estão em quatro grupos: <em>Ciclos econômicos</em> (fumo, pau-brasil, cana de açúcar, café, drogas do sertão e borracha, mate, pecuária e algodão), <em>Caminhos</em> (Missões, Vacaria dos Pinhais, Praia, tropas e alternativos), <em>Imigração e colonização</em> (alemães, italianos, açorianos, outras etnias e zonas de colonização) e <em>Outros</em> (reduções, rumos dos bandeirantes e Tordesilhas). Há um campo de busca por nome.</li>
+                    <li><strong>Painel de camadas:</strong> as camadas estão em quatro grupos: <em>Ciclos econômicos</em> (fumo, pau-brasil, cana de açúcar, café, drogas do sertão e borracha, mate, pecuária, algodão e ouro), <em>Caminhos</em> (Missões, Vacaria dos Pinhais, Praia, tropas e alternativos), <em>Imigração e colonização</em> (alemães, italianos, açorianos, outras etnias e zonas de colonização) e <em>Outros</em> (reduções, rumos dos bandeirantes e Tordesilhas). Há um campo de busca por nome.</li>
                     <li><strong>Mapa base:</strong> Satélite, Satélite com nomes, Mapa claro e Relevo. Os fundos claros deixam as camadas mais legíveis no projetor.</li>
                     <li><strong>Linha do tempo:</strong> ao ligar “Filtrar por ano” ou arrastar o controle, o mapa mostra só o que existia no ano escolhido, de 1500 até hoje. O botão de reproduzir passa os anos sozinho, e barras sob a régua mostram o período de cada camada ligada.</li>
                     <li><strong>Botão “i”:</strong> abre o texto explicativo da camada, com o período, a fonte e a justificativa.</li>
